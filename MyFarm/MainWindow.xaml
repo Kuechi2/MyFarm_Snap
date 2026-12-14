@@ -9,7 +9,7 @@
     <Window.Background>
         <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
             <GradientStop Color="Black"/>
-            <GradientStop Color="#FF568BFF" Offset="1"/>
+            <GradientStop Color="#FFBAFF91" Offset="1"/>
         </LinearGradientBrush>
     </Window.Background>
     <Grid>
@@ -17,23 +17,23 @@
             <ColumnDefinition Width="80*">
 
             </ColumnDefinition>
-            <ColumnDefinition Width="20*">
+            <ColumnDefinition Width="150">
 
 
             </ColumnDefinition>
         </Grid.ColumnDefinitions>
 
-        <DataGrid x:Name="Tierliste" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="0,0,123,0" Grid.ColumnSpan="2"/>
+        <DataGrid x:Name="Tierliste" d:ItemsSource="{d:SampleData ItemCount=5}"/>
 
-        <Button Content="Grüssen" HorizontalAlignment="Left" VerticalAlignment="Top" Height="28" Width="60" Click="GreetClick" Grid.Column="1" Margin="90,209,0,0"/>
-        <Label Content="Die Farm" HorizontalAlignment="Left" VerticalAlignment="Top" Foreground="White" FontSize="16" Grid.Column="1" Margin="48,6,0,0"/>
-        <Rectangle HorizontalAlignment="Left" Height="120"  Stroke="AntiqueWhite" VerticalAlignment="Top" Width="113" Grid.Column="1" Margin="42,70,0,0"/>
-        <TextBox x:Name="UiName" HorizontalAlignment="Left"  TextWrapping="Wrap" Text="Bello" VerticalAlignment="Top" Width="98" Grid.Column="1" Margin="48,133,0,0"/>
-        <TextBox x:Name="UiAlter" HorizontalAlignment="Left" TextWrapping="Wrap" Text="5" VerticalAlignment="Top" Width="98" Grid.Column="1" Margin="48,94,0,0"/>
-        <Button Content="Neu" HorizontalAlignment="Left" VerticalAlignment="Top" Height="22" Width="102" Click="NeuClick" Grid.Column="1" Margin="48,165,0,0"/>
-        <Label Content="Neues Tier" HorizontalAlignment="Left" VerticalAlignment="Top" Height="26" Grid.Column="1" Margin="42,49,0,0" Foreground="White" Background="#00000000"/>
-        <Label Content="Name" HorizontalAlignment="Left" VerticalAlignment="Top" Height="26" Grid.Column="1" Margin="42,112,0,0" Foreground="White"/>
-        <Label Content="Alter" HorizontalAlignment="Left" VerticalAlignment="Top" Height="26" Grid.Column="1" Margin="42,70,0,0" Foreground="White"/>
+        <Button Content="Grüssen" HorizontalAlignment="Right" VerticalAlignment="Top" Height="28" Width="60" Click="GreetClick" Grid.Column="1" Margin="0,217,37,0"/>
+        <Label Content="Die Farm" HorizontalAlignment="Right" VerticalAlignment="Top" Foreground="White" FontSize="16" Grid.Column="1" Margin="0,10,10,0"/>
+        <Rectangle HorizontalAlignment="Right" Height="120"  Stroke="AntiqueWhite" VerticalAlignment="Top" Width="113" Grid.Column="1" Margin="0,70,10,0"/>
+        <TextBox x:Name="UiName" HorizontalAlignment="Right"  TextWrapping="Wrap" Text="Bello" VerticalAlignment="Top" Width="98" Grid.Column="1" Margin="0,134,18,0"/>
+        <TextBox x:Name="UiAlter" HorizontalAlignment="Right" TextWrapping="Wrap" Text="5" VerticalAlignment="Top" Width="98" Grid.Column="1" Margin="0,94,18,0"/>
+        <Button Content="Neu" HorizontalAlignment="Right" VerticalAlignment="Top" Height="22" Width="102" Click="NeuClick" Grid.Column="1" Margin="0,163,14,0"/>
+        <Label Content="Neues Tier" HorizontalAlignment="Right" VerticalAlignment="Top" Height="26" Grid.Column="1" Margin="0,46,36,0" Foreground="White" Background="#00000000"/>
+        <Label Content="Name" HorizontalAlignment="Right" VerticalAlignment="Top" Height="26" Grid.Column="1" Margin="0,112,78,0" Foreground="White"/>
+        <Label Content="Alter" HorizontalAlignment="Right" VerticalAlignment="Top" Height="26" Grid.Column="1" Margin="0,72,85,0" Foreground="White"/>
 
     </Grid>
 </Window>
